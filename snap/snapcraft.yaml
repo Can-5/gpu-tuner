@@ -1,0 +1,30 @@
+name: gpu-tuner
+base: core20
+version: '0.1.0'
+summary: GPU Tuner - NVIDIA laptop GPU monitoring and tuning
+description: |
+  Native Linux desktop application written in Rust with egui/eframe GUI.
+  Reads GPU sensor data via NVIDIA NVML and CPU/system info via Linux sysfs.
+  Features: real-time dashboard, bottleneck diagnosis, performance profiles,
+  safe power limit and GPU clock adjustment, auto mode (temperature-based),
+  dark theme, CSV export, multi-language (TR/EN).
+
+grade: stable
+confinement: strict
+
+apps:
+  gpu-tuner:
+    command: usr/bin/gpu-tuner
+    plugs: [hardware-observe, network, system-observe]
+
+parts:
+  gpu-tuner:
+    plugin: rust
+    source: .
+    rust-channel: stable
+    build-packages:
+      - libnvidia-ml-dev
+      - gcc
+      - pkg-config
+    stage-packages:
+      - libnvidia-ml1

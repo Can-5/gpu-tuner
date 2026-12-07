@@ -1,0 +1,40 @@
+{
+  "app-id": "org.gpu_tuner.GpuTuner",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "45",
+  "sdk": "org.gnome.Sdk",
+  "command": "gpu-tuner",
+  "finish-args": [
+    "--share=network",
+    "--device=nvidia",
+    "--talk-name=org.freedesktop.Flatpak.Service"
+  ],
+  "modules": [
+    {
+      "name": "gpu-tuner",
+      "buildsystem": "cargo",
+      "config": {
+        "vendored": true
+      },
+      "sources": [
+        {
+          "type": "dir",
+          "path": "."
+        }
+      ],
+      "build-options": {
+        "env": {
+          "CARGO_BUILD_TARGET": "x86_64-unknown-linux-gnu"
+        }
+      },
+      "cleanup": [
+        "/include",
+        "/lib/pkgconfig",
+        "/share/doc",
+        "/share/man",
+        "/share/gdb"
+      ],
+      "subpath": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=GPU Tuner
+GenericName=GPU Monitoring and Tuning
+Comment=RTX 3060 Laptop GPU izleme, teşhis ve güvenli optimizasyon (Fedora KDE)
+Exec=gpu-tuner
+Icon=gpu-tuner
+Terminal=false
+Type=Application
+Categories=System;Monitor;Settings;
+Keywords=gpu;nvidia;monitoring;tuning;overclock;
+StartupNotify=true
+X-Fedora-ShowIn=KDE;

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=GPU Tuner
+GenericName=GPU Monitoring and Tuning
+Comment=NVIDIA laptop GPU monitoring, diagnosis and safe optimization
+Exec=gpu-tuner
+Icon=gpu-tuner
+Terminal=false
+Type=Application
+Categories=System;Monitor;Settings;
+Keywords=gpu;nvidia;monitoring;tuning;overclock;
+StartupNotify=true

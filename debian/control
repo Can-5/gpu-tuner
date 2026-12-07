@@ -1,0 +1,19 @@
+Source: gpu-tuner
+Section: utils
+Priority: optional
+Maintainer: Can-5 <ilkaycan@example.com>
+Build-Depends: debhelper (>= 9), cargo, rustc, libnvidia-ml-dev, desktop-file-utils
+Standards-Version: 4.5.0
+Homepage: https://github.com/ilkaycan/gpu-tuner
+Vcs-Git: https://github.com/ilkaycan/gpu-tuner.git
+Vcs-Browser: https://github.com/ilkaycan/gpu-tuner
+
+Package: gpu-tuner
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}, libnvidia-ml1, nvidia-driver
+Description: GPU Tuner - NVIDIA laptop GPU monitoring, diagnosis and safe optimization
+ Native Linux desktop application written in Rust with egui/eframe GUI.
+ Reads GPU sensor data via NVIDIA NVML and CPU/system info via Linux sysfs.
+ Features: real-time dashboard, bottleneck diagnosis, performance profiles,
+ safe power limit and GPU clock adjustment, auto mode (temperature-based),
+ dark theme, CSV export, multi-language (TR/EN).
